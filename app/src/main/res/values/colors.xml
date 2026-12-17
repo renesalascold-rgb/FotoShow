@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Amarillo cómic: fondo del icono. -->
+    <color name="ic_launcher_background">#FFFFD23F</color>
+    <color name="fondo">#FF121212</color>
+</resources>

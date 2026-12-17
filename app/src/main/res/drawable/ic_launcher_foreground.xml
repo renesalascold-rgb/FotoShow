@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Globo de cómic con una cámara adentro. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Contornos negros (la mitad interior queda tapada por el relleno). -->
+    <path
+        android:strokeColor="#FF111111"
+        android:strokeWidth="6"
+        android:pathData="M28,50 a26,20 0 1,0 52,0 a26,20 0 1,0 -52,0 z" />
+    <path
+        android:strokeColor="#FF111111"
+        android:strokeWidth="6"
+        android:strokeLineJoin="round"
+        android:pathData="M40,64 L32,81 L54,69 z" />
+
+    <!-- Relleno blanco del globo y su colita. -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M28,50 a26,20 0 1,0 52,0 a26,20 0 1,0 -52,0 z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M40,64 L32,81 L54,69 z" />
+
+    <!-- Cámara. -->
+    <path
+        android:fillColor="#FF111111"
+        android:pathData="M44,44 h20 a2,2 0 0 1 2,2 v10 a2,2 0 0 1 -2,2 h-20 a2,2 0 0 1 -2,-2 v-10 a2,2 0 0 1 2,-2 z" />
+    <path
+        android:fillColor="#FF111111"
+        android:pathData="M49,44 l2,-3 h6 l2,3 z" />
+    <path
+        android:fillColor="#FFFFD23F"
+        android:pathData="M49.5,51 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0 z" />
+    <path
+        android:fillColor="#FF111111"
+        android:pathData="M51.8,51 a2.2,2.2 0 1,0 4.4,0 a2.2,2.2 0 1,0 -4.4,0 z" />
+</vector>
